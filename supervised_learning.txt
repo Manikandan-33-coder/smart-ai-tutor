@@ -1,0 +1,4 @@
+Supervised learning uses labeled data to train models. 
+This means the input data already has the correct output values.
+Common supervised learning algorithms include Linear Regression, Decision Trees, Random Forests, and Support Vector Machines.
+Examples include predicting house prices, classifying emails as spam or not, and recognizing handwritten digits.

@@ -1,0 +1,4 @@
+Deep Learning is a specialized branch of Machine Learning that uses neural networks with many layers.
+These layers automatically learn complex features from large datasets.
+Deep Learning is used in image recognition, natural language processing, and autonomous vehicles.
+Popular architectures include Convolutional Neural Networks (CNNs) and Recurrent Neural Networks (RNNs).

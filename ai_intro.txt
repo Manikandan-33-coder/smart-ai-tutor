@@ -1,0 +1,4 @@
+Artificial Intelligence (AI) is the simulation of human intelligence by machines. 
+It allows systems to learn from data, reason about situations, and make decisions.
+AI is used in many fields including healthcare, finance, robotics, and education. 
+The main goal of AI is to create systems that can think, learn, and act like humans.

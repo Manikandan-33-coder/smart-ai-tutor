@@ -1,0 +1,4 @@
+Unsupervised learning works with unlabeled data. 
+The system tries to identify hidden structures or patterns within the dataset.
+Common techniques include clustering (like K-Means) and dimensionality reduction (like PCA).
+It is often used in customer segmentation, anomaly detection, and market basket analysis.
